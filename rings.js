@@ -1,5 +1,4 @@
 // olympics rings with p5.js
-
 function setup() {
   createCanvas(800, 800);
 }
